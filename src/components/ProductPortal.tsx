@@ -8,7 +8,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import {
   BookOpen, Sparkles, Brain, CheckCircle, ChevronRight, ArrowRight,
   Shield, Activity, HelpCircle, AlertCircle, Compass, Smile, Info,
-  Zap, Flame, Award, History, Grid3X3, Trash2, RefreshCw, BarChart2,
+  Zap, Flame, Trophy, Award, History, Grid3X3, Trash2, RefreshCw, BarChart2,
   CheckCircle2, Timer
 } from 'lucide-react';
 import { GameId, GameRecord, BrainStats } from '../types';
@@ -482,16 +482,6 @@ export default function ProductPortal({ onSelectGame, records, activeTab, setAct
               data-gsap="pillars-section"
               className="space-y-6 relative py-6"
             >
-              {/* Massive English Background Text - Animated Parallax Reveal */}
-              <div className="absolute inset-x-0 -top-8 flex justify-center overflow-hidden pointer-events-none select-none z-0">
-                <h3
-                  data-gsap="pillars-bg"
-                  className="text-7xl sm:text-[9rem] font-black tracking-[0.25em] uppercase text-indigo-500 font-mono"
-                >
-                  PILLARS
-                </h3>
-              </div>
-
               <div data-gsap="pillars-title" className="relative z-10 text-center space-y-2">
                 <span
                   className="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-400 block"
@@ -583,21 +573,11 @@ export default function ProductPortal({ onSelectGame, records, activeTab, setAct
               </div>
             </div>
 
-            {/* Practical Advice Section */}
+            {/* Neural Connection Visualization */}
             <div
               data-gsap="regimen-section"
               className="relative py-6"
             >
-              {/* Giant Background Parallax text */}
-              <div className="absolute inset-x-0 -top-8 flex justify-center overflow-hidden pointer-events-none select-none z-0">
-                <h3
-                  data-gsap="regimen-bg"
-                  className="text-7xl sm:text-[9rem] font-black tracking-[0.25em] uppercase text-indigo-500 font-mono"
-                >
-                  REGIMEN
-                </h3>
-              </div>
-
               <div data-gsap="regimen-card" className="relative z-10"
               >
                 <BorderGlow
@@ -609,39 +589,146 @@ export default function ProductPortal({ onSelectGame, records, activeTab, setAct
                   glowIntensity={1.0}
                   className="w-full"
                 >
-                  <div className="p-6 md:p-8 flex flex-col md:flex-row items-center gap-8 shadow-lg shadow-black/20 backdrop-blur-xl bg-black/5">
-                    <div className="w-16 h-16 shrink-0 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center">
-                      <Info className="w-8 h-8" />
+                  <div className="p-6 md:p-8 space-y-6 backdrop-blur-xl bg-black/5">
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500/20 to-cyan-500/20 border border-indigo-500/20 flex items-center justify-center">
+                        <Brain className="w-5 h-5 text-indigo-400" />
+                      </div>
+                      <div>
+                        <span className="text-[10px] font-black text-slate-500 uppercase tracking-[0.25em] block">NEUROSCIENCE // 神经可塑性</span>
+                        <h4 className="text-base font-extrabold text-white">大脑神经网络动态</h4>
+                      </div>
                     </div>
-                    <div className="space-y-2 flex-1">
-                      <h4 className="text-base font-extrabold text-slate-200">科学训练三段式建议：</h4>
-                      <p className="text-xs text-slate-400 leading-relaxed">
-                        1. <strong>早间唤醒 (1分钟)</strong>：早起后开启一轮 3x3 舒尔特或反应力测试，瞬间加速额叶血流量，神清气爽开启新一天；<br />
-                        2. <strong>午后充能 (3分钟)</strong>：感到困倦时进行 1 轮斯特鲁普抗干扰，有效击退由腺苷堆积引起的短暂思维迟缓；<br />
-                        3. <strong>周度复盘 (1分钟)</strong>：周末在统计面板观察大脑评估指数，若低于 60 分表明近期过度疲劳，请及时调整睡眠与生活作息。
-                      </p>
+
+                    {/* Neural Network Visualization */}
+                    <div className="relative h-[200px] w-full overflow-hidden rounded-xl">
+                      <svg viewBox="0 0 600 200" className="w-full h-full" fill="none">
+                        {/* Background glow */}
+                        <defs>
+                          <radialGradient id="neuralGlow1" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stopColor="rgba(99,102,241,0.15)" />
+                            <stop offset="100%" stopColor="transparent" />
+                          </radialGradient>
+                          <radialGradient id="neuralGlow2" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stopColor="rgba(56,189,248,0.12)" />
+                            <stop offset="100%" stopColor="transparent" />
+                          </radialGradient>
+                          <linearGradient id="synapseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stopColor="rgba(99,102,241,0.6)" />
+                            <stop offset="50%" stopColor="rgba(139,92,246,0.4)" />
+                            <stop offset="100%" stopColor="rgba(56,189,248,0.6)" />
+                          </linearGradient>
+                        </defs>
+                        <rect width="600" height="200" fill="url(#neuralGlow1)" />
+
+                        {/* Neural pathways - synapse connections */}
+                        <g className="animate-pulse" style={{ animationDuration: '4s' }}>
+                          <path d="M80 60 Q150 30 220 70 Q290 110 360 65 Q430 20 520 55" stroke="url(#synapseGrad)" strokeWidth="1.5" strokeDasharray="4 4" opacity="0.5">
+                            <animate attributeName="stroke-dashoffset" from="0" to="-16" dur="2s" repeatCount="indefinite" />
+                          </path>
+                          <path d="M60 140 Q180 100 300 145 Q420 190 540 130" stroke="url(#synapseGrad)" strokeWidth="1.5" strokeDasharray="4 4" opacity="0.4">
+                            <animate attributeName="stroke-dashoffset" from="0" to="-16" dur="2.5s" repeatCount="indefinite" />
+                          </path>
+                          <path d="M100 100 Q200 60 300 100 Q400 140 500 100" stroke="rgba(139,92,246,0.3)" strokeWidth="1" strokeDasharray="3 3" opacity="0.5">
+                            <animate attributeName="stroke-dashoffset" from="0" to="-12" dur="3s" repeatCount="indefinite" />
+                          </path>
+                        </g>
+
+                        {/* Cross connections */}
+                        <g>
+                          <line x1="80" y1="60" x2="300" y2="145" stroke="rgba(99,102,241,0.15)" strokeWidth="0.8" />
+                          <line x1="220" y1="70" x2="540" y2="130" stroke="rgba(56,189,248,0.12)" strokeWidth="0.8" />
+                          <line x1="360" y1="65" x2="60" y2="140" stroke="rgba(139,92,246,0.1)" strokeWidth="0.8" />
+                        </g>
+
+                        {/* Neurons - prefrontal cortex cluster */}
+                        <g className="animate-pulse" style={{ animationDuration: '3s' }}>
+                          <circle cx="80" cy="60" r="8" fill="rgba(99,102,241,0.2)" stroke="rgba(99,102,241,0.5)" strokeWidth="1">
+                            <animate attributeName="r" values="8;10;8" dur="3s" repeatCount="indefinite" />
+                          </circle>
+                          <circle cx="80" cy="60" r="3" fill="rgba(99,102,241,0.8)" />
+
+                          <circle cx="220" cy="70" r="9" fill="rgba(139,92,246,0.2)" stroke="rgba(139,92,246,0.5)" strokeWidth="1">
+                            <animate attributeName="r" values="9;11;9" dur="3.5s" repeatCount="indefinite" />
+                          </circle>
+                          <circle cx="220" cy="70" r="3.5" fill="rgba(139,92,246,0.8)" />
+
+                          <circle cx="360" cy="65" r="10" fill="rgba(56,189,248,0.2)" stroke="rgba(56,189,248,0.5)" strokeWidth="1">
+                            <animate attributeName="r" values="10;12;10" dur="4s" repeatCount="indefinite" />
+                          </circle>
+                          <circle cx="360" cy="65" r="4" fill="rgba(56,189,248,0.8)" />
+
+                          <circle cx="520" cy="55" r="8" fill="rgba(99,102,241,0.2)" stroke="rgba(99,102,241,0.5)" strokeWidth="1">
+                            <animate attributeName="r" values="8;10;8" dur="3.2s" repeatCount="indefinite" />
+                          </circle>
+                          <circle cx="520" cy="55" r="3" fill="rgba(99,102,241,0.8)" />
+                        </g>
+
+                        {/* Neurons - hippocampus cluster */}
+                        <g className="animate-pulse" style={{ animationDuration: '4s' }}>
+                          <circle cx="60" cy="140" r="7" fill="rgba(56,189,248,0.2)" stroke="rgba(56,189,248,0.5)" strokeWidth="1">
+                            <animate attributeName="r" values="7;9;7" dur="3.8s" repeatCount="indefinite" />
+                          </circle>
+                          <circle cx="60" cy="140" r="2.5" fill="rgba(56,189,248,0.8)" />
+
+                          <circle cx="300" cy="145" r="10" fill="rgba(99,102,241,0.2)" stroke="rgba(99,102,241,0.5)" strokeWidth="1">
+                            <animate attributeName="r" values="10;12;10" dur="4.2s" repeatCount="indefinite" />
+                          </circle>
+                          <circle cx="300" cy="145" r="4" fill="rgba(99,102,241,0.8)" />
+
+                          <circle cx="540" cy="130" r="8" fill="rgba(139,92,246,0.2)" stroke="rgba(139,92,246,0.5)" strokeWidth="1">
+                            <animate attributeName="r" values="8;10;8" dur="3.6s" repeatCount="indefinite" />
+                          </circle>
+                          <circle cx="540" cy="130" r="3" fill="rgba(139,92,246,0.8)" />
+                        </g>
+
+                        {/* Signal pulses traveling along pathways */}
+                        <circle r="2" fill="rgba(139,92,246,0.9)">
+                          <animateMotion dur="2s" repeatCount="indefinite" path="M80 60 Q150 30 220 70 Q290 110 360 65 Q430 20 520 55" />
+                        </circle>
+                        <circle r="2" fill="rgba(56,189,248,0.9)">
+                          <animateMotion dur="2.5s" repeatCount="indefinite" path="M60 140 Q180 100 300 145 Q420 190 540 130" />
+                        </circle>
+                        <circle r="1.5" fill="rgba(99,102,241,0.8)">
+                          <animateMotion dur="3s" repeatCount="indefinite" path="M100 100 Q200 60 300 100 Q400 140 500 100" />
+                        </circle>
+
+                        {/* Labels */}
+                        <text x="80" y="38" textAnchor="middle" fill="rgba(99,102,241,0.6)" fontSize="8" fontFamily="monospace">前额叶</text>
+                        <text x="300" y="168" textAnchor="middle" fill="rgba(99,102,241,0.6)" fontSize="8" fontFamily="monospace">海马体</text>
+                        <text x="360" y="42" textAnchor="middle" fill="rgba(56,189,248,0.6)" fontSize="8" fontFamily="monospace">顶叶</text>
+                        <text x="540" y="112" textAnchor="middle" fill="rgba(139,92,246,0.6)" fontSize="8" fontFamily="monospace">运动皮层</text>
+                      </svg>
+                    </div>
+
+                    {/* Description */}
+                    <div className="grid grid-cols-3 gap-3">
+                      <div className="bg-slate-950/30 border border-white/8 rounded-lg p-3 text-center">
+                        <span className="block text-sm font-black text-indigo-400">突触重连</span>
+                        <span className="block text-[9px] text-slate-500 mt-1">坚持训练 21 天，促进神经元新连接生成</span>
+                      </div>
+                      <div className="bg-slate-950/30 border border-white/8 rounded-lg p-3 text-center">
+                        <span className="block text-sm font-black text-purple-400">髓鞘增厚</span>
+                        <span className="block text-[9px] text-slate-500 mt-1">反复练习加速神经信号传导速度</span>
+                      </div>
+                      <div className="bg-slate-950/30 border border-white/8 rounded-lg p-3 text-center">
+                        <span className="block text-sm font-black text-cyan-400">认知迁移</span>
+                        <span className="block text-[9px] text-slate-500 mt-1">训练效果迁移到日常工作与学习中</span>
+                      </div>
                     </div>
                   </div>
                 </BorderGlow>
               </div>
             </div>
 
-            {/* App Offline Desktop Feature */}
+
+            {/* Training Data Visualization */}
             <div
               data-gsap="offline-section"
               className="relative py-6 space-y-4"
             >
-              <div className="absolute inset-x-0 -top-8 flex justify-center overflow-hidden pointer-events-none select-none z-0">
-                <h3
-                  data-gsap="offline-bg"
-                  className="text-7xl sm:text-[9rem] font-black tracking-[0.25em] uppercase text-indigo-500 font-mono"
-                >
-                  OFFLINE
-                </h3>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center relative z-10">
-                {/* Left side: content details */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch relative z-10">
+                {/* Left: Training Trend Chart */}
                 <div data-gsap="offline-left"
                   className="h-full"
                 >
@@ -654,20 +741,98 @@ export default function ProductPortal({ onSelectGame, records, activeTab, setAct
                     glowIntensity={1.0}
                     className="w-full h-full"
                   >
-                    <div className="p-6 space-y-4 text-left backdrop-blur-xl bg-black/5">
-                      <span className="text-[10px] font-black text-slate-500 uppercase tracking-[0.25em] block">AUTONOMOUS RUNTIME // 离线尊享</span>
-                      <h4 className="text-xl font-black text-white tracking-wide">支持 100% 独立离线计算</h4>
-                      <p className="text-xs text-slate-400 leading-relaxed">
-                        本程序包含独立单文件版。完全不依赖任何外部云端服务器，即便在飞行模式或没有网络信号的荒野深林，也能畅爽进行完整的神经反射、专注力训练并享受完整清亮的环境音效。
-                      </p>
-                      <p className="text-xs text-slate-400 leading-relaxed">
-                        所有训练数据均在您的设备内完成毫秒级计算并存储于私有沙盒中。零网络延迟、零网络依赖、绝对信息隐私屏障，彻底阻断第三方行为追踪。
-                      </p>
+                    <div className="p-6 space-y-4 backdrop-blur-xl bg-black/5 h-full flex flex-col">
+                      <div>
+                        <span className="text-[10px] font-black text-slate-500 uppercase tracking-[0.25em] block">ANALYTICS // 训练数据</span>
+                        <h4 className="text-lg font-black text-white tracking-wide mt-1">认知能力趋势</h4>
+                      </div>
+
+                      {/* SVG Line Chart */}
+                      <div className="flex-1 min-h-[180px] relative">
+                        <svg viewBox="0 0 400 160" className="w-full h-full" fill="none">
+                          <defs>
+                            <linearGradient id="lineGrad1" x1="0" y1="0" x2="1" y2="0">
+                              <stop offset="0%" stopColor="#6366f1" />
+                              <stop offset="100%" stopColor="#818cf8" />
+                            </linearGradient>
+                            <linearGradient id="lineGrad2" x1="0" y1="0" x2="1" y2="0">
+                              <stop offset="0%" stopColor="#10b981" />
+                              <stop offset="100%" stopColor="#34d399" />
+                            </linearGradient>
+                            <linearGradient id="lineGrad3" x1="0" y1="0" x2="1" y2="0">
+                              <stop offset="0%" stopColor="#8b5cf6" />
+                              <stop offset="100%" stopColor="#a78bfa" />
+                            </linearGradient>
+                            <linearGradient id="lineGrad4" x1="0" y1="0" x2="1" y2="0">
+                              <stop offset="0%" stopColor="#f59e0b" />
+                              <stop offset="100%" stopColor="#fbbf24" />
+                            </linearGradient>
+                            <linearGradient id="areaFill1" x1="0" y1="0" x2="0" y2="1">
+                              <stop offset="0%" stopColor="rgba(99,102,241,0.15)" />
+                              <stop offset="100%" stopColor="transparent" />
+                            </linearGradient>
+                          </defs>
+
+                          {/* Grid lines */}
+                          {[40, 70, 100, 130].map(y => (
+                            <line key={y} x1="40" y1={y} x2="380" y2={y} stroke="rgba(255,255,255,0.05)" strokeWidth="0.5" />
+                          ))}
+                          {[40, 120, 200, 280, 360].map(x => (
+                            <line key={x} x1={x} y1="20" x2={x} y2="140" stroke="rgba(255,255,255,0.03)" strokeWidth="0.5" />
+                          ))}
+
+                          {/* Y axis labels */}
+                          <text x="35" y="43" textAnchor="end" fill="rgba(148,163,184,0.5)" fontSize="8" fontFamily="monospace">100</text>
+                          <text x="35" y="73" textAnchor="end" fill="rgba(148,163,184,0.5)" fontSize="8" fontFamily="monospace">75</text>
+                          <text x="35" y="103" textAnchor="end" fill="rgba(148,163,184,0.5)" fontSize="8" fontFamily="monospace">50</text>
+                          <text x="35" y="133" textAnchor="end" fill="rgba(148,163,184,0.5)" fontSize="8" fontFamily="monospace">25</text>
+
+                          {/* X axis labels */}
+                          <text x="40" y="155" textAnchor="middle" fill="rgba(148,163,184,0.4)" fontSize="7" fontFamily="monospace">Mon</text>
+                          <text x="120" y="155" textAnchor="middle" fill="rgba(148,163,184,0.4)" fontSize="7" fontFamily="monospace">Tue</text>
+                          <text x="200" y="155" textAnchor="middle" fill="rgba(148,163,184,0.4)" fontSize="7" fontFamily="monospace">Wed</text>
+                          <text x="280" y="155" textAnchor="middle" fill="rgba(148,163,184,0.4)" fontSize="7" fontFamily="monospace">Thu</text>
+                          <text x="360" y="155" textAnchor="middle" fill="rgba(148,163,184,0.4)" fontSize="7" fontFamily="monospace">Fri</text>
+
+                          {/* Area fill under focus line */}
+                          <path d="M40 110 L120 85 L200 70 L280 55 L360 42 L360 140 L40 140 Z" fill="url(#areaFill1)" />
+
+                          {/* Focus (attention) line */}
+                          <polyline points="40,110 120,85 200,70 280,55 360,42" stroke="url(#lineGrad1)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+
+                          {/* Control line */}
+                          <polyline points="40,120 120,100 200,90 280,78 360,65" stroke="url(#lineGrad2)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="4 2" />
+
+                          {/* Memory line */}
+                          <polyline points="40,130 120,115 200,105 280,90 360,75" stroke="url(#lineGrad3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="6 3" />
+
+                          {/* Reaction line */}
+                          <polyline points="40,105 120,95 200,80 280,70 360,58" stroke="url(#lineGrad4)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="2 2" />
+
+                          {/* Data points on focus line */}
+                          {[[40,110],[120,85],[200,70],[280,55],[360,42]].map(([cx,cy], i) => (
+                            <circle key={i} cx={cx} cy={cy} r="3" fill="#0f172a" stroke="#6366f1" strokeWidth="1.5" />
+                          ))}
+
+                          {/* Current value indicator */}
+                          <circle cx="360" cy="42" r="5" fill="rgba(99,102,241,0.3)" stroke="#6366f1" strokeWidth="1">
+                            <animate attributeName="r" values="5;7;5" dur="2s" repeatCount="indefinite" />
+                          </circle>
+                        </svg>
+                      </div>
+
+                      {/* Legend */}
+                      <div className="flex flex-wrap gap-3 justify-center">
+                        <div className="flex items-center gap-1.5"><span className="w-3 h-0.5 bg-indigo-500 rounded" /><span className="text-[8px] text-slate-500">专注力</span></div>
+                        <div className="flex items-center gap-1.5"><span className="w-3 h-0.5 bg-emerald-500 rounded" style={{ borderTop: '1px dashed #10b981' }} /><span className="text-[8px] text-slate-500">认知控制</span></div>
+                        <div className="flex items-center gap-1.5"><span className="w-3 h-0.5 bg-purple-500 rounded" style={{ borderTop: '1px dashed #8b5cf6' }} /><span className="text-[8px] text-slate-500">工作记忆</span></div>
+                        <div className="flex items-center gap-1.5"><span className="w-3 h-0.5 bg-amber-500 rounded" style={{ borderTop: '1px dashed #f59e0b' }} /><span className="text-[8px] text-slate-500">反应力</span></div>
+                      </div>
                     </div>
                   </BorderGlow>
                 </div>
 
-                {/* Right side: High-End Mockup with Clip Mask Reveal and Parallax Hover effect */}
+                {/* Right: Key Statistics */}
                 <div data-gsap="offline-right"
                   className="h-full"
                 >
@@ -680,93 +845,81 @@ export default function ProductPortal({ onSelectGame, records, activeTab, setAct
                     glowIntensity={1.0}
                     className="w-full h-full"
                   >
-                  <div className="relative rounded-2xl overflow-hidden bg-gradient-to-br from-indigo-950/60 via-slate-950/80 to-slate-900/60 group">
-                  {/* Sliding Curtain mask reveal overlay — removed: content is now rich enough without mask */}
-
-                  {/* Inner decorative circuit-board pattern */}
-                  <div
-                    data-gsap="offline-mockup-inner"
-                    className="absolute inset-0 z-0 opacity-20 bg-gradient-to-tr from-indigo-950/50 to-slate-900/30 flex items-center justify-center"
-                  >
-                    <svg viewBox="0 0 200 160" className="w-full h-full" fill="none">
-                      {/* Circuit traces */}
-                      <line x1="0" y1="40" x2="200" y2="40" stroke="rgba(99,102,241,0.15)" strokeWidth="0.5" />
-                      <line x1="0" y1="80" x2="200" y2="80" stroke="rgba(99,102,241,0.15)" strokeWidth="0.5" />
-                      <line x1="0" y1="120" x2="200" y2="120" stroke="rgba(99,102,241,0.15)" strokeWidth="0.5" />
-                      <line x1="50" y1="0" x2="50" y2="160" stroke="rgba(99,102,241,0.15)" strokeWidth="0.5" />
-                      <line x1="100" y1="0" x2="100" y2="160" stroke="rgba(99,102,241,0.15)" strokeWidth="0.5" />
-                      <line x1="150" y1="0" x2="150" y2="160" stroke="rgba(99,102,241,0.15)" strokeWidth="0.5" />
-                      {/* Nodes */}
-                      <circle cx="50" cy="40" r="3" fill="rgba(99,102,241,0.25)" />
-                      <circle cx="100" cy="80" r="4" fill="rgba(99,102,241,0.3)" />
-                      <circle cx="150" cy="40" r="3" fill="rgba(56,189,248,0.25)" />
-                      <circle cx="50" cy="120" r="3" fill="rgba(56,189,248,0.25)" />
-                      <circle cx="150" cy="120" r="3" fill="rgba(99,102,241,0.25)" />
-                      {/* Connecting paths */}
-                      <path d="M50 40 L100 80 L150 40" stroke="rgba(99,102,241,0.2)" strokeWidth="1" />
-                      <path d="M50 120 L100 80 L150 120" stroke="rgba(56,189,248,0.15)" strokeWidth="1" />
-                      {/* Hexagon frame */}
-                      <polygon points="100,20 130,35 130,65 100,80 70,65 70,35" stroke="rgba(99,102,241,0.12)" strokeWidth="0.75" />
-                      <polygon points="100,80 130,95 130,125 100,140 70,125 70,95" stroke="rgba(56,189,248,0.1)" strokeWidth="0.75" />
-                    </svg>
-                  </div>
-
-                  {/* Main content */}
-                  <div className="relative z-10 p-5 space-y-4">
-                    {/* Top status bar */}
-                    <div className="flex items-center justify-between font-mono text-[9px] text-indigo-400 tracking-widest uppercase">
-                      <div className="flex items-center gap-1.5">
-                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                        <span>STATUS: LOCAL_SHIELD</span>
+                    <div className="p-6 space-y-4 backdrop-blur-xl bg-black/5 h-full flex flex-col">
+                      <div>
+                        <span className="text-[10px] font-black text-slate-500 uppercase tracking-[0.25em] block">PERFORMANCE // 训练成果</span>
+                        <h4 className="text-lg font-black text-white tracking-wide mt-1">核心指标概览</h4>
                       </div>
-                      <span className="text-indigo-500/60">v1.0.0</span>
-                    </div>
 
-                    {/* Terminal-style readout */}
-                    <div className="bg-slate-950/40 border border-white/10 rounded-lg p-3 font-mono text-[10px] space-y-1.5">
-                      <div className="flex items-center gap-2 mb-2">
-                        <span className="w-2 h-2 rounded-full bg-red-500/70" />
-                        <span className="w-2 h-2 rounded-full bg-yellow-500/70" />
-                        <span className="w-2 h-2 rounded-full bg-emerald-500/70" />
-                        <span className="text-slate-600 text-[8px] ml-1">brain-camp://local</span>
+                      {/* Stat cards grid */}
+                      <div className="grid grid-cols-2 gap-3 flex-1">
+                        <div className="bg-slate-950/30 border border-white/8 rounded-xl p-4 flex flex-col justify-between">
+                          <div className="flex items-center gap-2">
+                            <div className="w-8 h-8 rounded-lg bg-indigo-500/10 flex items-center justify-center">
+                              <Activity className="w-4 h-4 text-indigo-400" />
+                            </div>
+                            <span className="text-[9px] text-slate-500 uppercase tracking-wider font-mono">总训练</span>
+                          </div>
+                          <div>
+                            <span className="block text-2xl font-black text-white tabular-nums">--</span>
+                            <span className="block text-[8px] text-slate-600 font-mono">次训练</span>
+                          </div>
+                        </div>
+
+                        <div className="bg-slate-950/30 border border-white/8 rounded-xl p-4 flex flex-col justify-between">
+                          <div className="flex items-center gap-2">
+                            <div className="w-8 h-8 rounded-lg bg-emerald-500/10 flex items-center justify-center">
+                              <Flame className="w-4 h-4 text-emerald-400" />
+                            </div>
+                            <span className="text-[9px] text-slate-500 uppercase tracking-wider font-mono">连续</span>
+                          </div>
+                          <div>
+                            <span className="block text-2xl font-black text-emerald-400 tabular-nums">--</span>
+                            <span className="block text-[8px] text-slate-600 font-mono">天打卡</span>
+                          </div>
+                        </div>
+
+                        <div className="bg-slate-950/30 border border-white/8 rounded-xl p-4 flex flex-col justify-between">
+                          <div className="flex items-center gap-2">
+                            <div className="w-8 h-8 rounded-lg bg-purple-500/10 flex items-center justify-center">
+                              <Trophy className="w-4 h-4 text-purple-400" />
+                            </div>
+                            <span className="text-[9px] text-slate-500 uppercase tracking-wider font-mono">最佳</span>
+                          </div>
+                          <div>
+                            <span className="block text-2xl font-black text-purple-400 tabular-nums">--</span>
+                            <span className="block text-[8px] text-slate-600 font-mono">综合评分</span>
+                          </div>
+                        </div>
+
+                        <div className="bg-slate-950/30 border border-white/8 rounded-xl p-4 flex flex-col justify-between">
+                          <div className="flex items-center gap-2">
+                            <div className="w-8 h-8 rounded-lg bg-amber-500/10 flex items-center justify-center">
+                              <Zap className="w-4 h-4 text-amber-400" />
+                            </div>
+                            <span className="text-[9px] text-slate-500 uppercase tracking-wider font-mono">反应</span>
+                          </div>
+                          <div>
+                            <span className="block text-2xl font-black text-amber-400 tabular-nums">--</span>
+                            <span className="block text-[8px] text-slate-600 font-mono">ms 平均</span>
+                          </div>
+                        </div>
                       </div>
-                      <div className="text-slate-500">$ brain_training --mode offline</div>
-                      <div className="text-emerald-400">✓ All modules loaded locally</div>
-                      <div className="text-slate-500">$ check_network_dependency</div>
-                      <div className="text-emerald-400">✓ Zero external requests required</div>
-                      <div className="text-slate-400 animate-pulse">$ _</div>
+
+                      {/* Bottom summary bar */}
+                      <div className="flex items-center justify-between bg-indigo-500/8 border border-white/10 px-4 py-2.5 rounded-lg">
+                        <div className="flex items-center gap-2">
+                          <span className="w-2 h-2 rounded-full bg-indigo-400 animate-pulse" />
+                          <span className="text-[9px] text-indigo-300 font-medium">训练数据实时追踪中</span>
+                        </div>
+                        <span className="text-[8px] text-slate-600 font-mono">100% LOCAL</span>
+                      </div>
                     </div>
-
-                    {/* Feature metrics row */}
-                    <div className="grid grid-cols-3 gap-2">
-                      <div className="bg-slate-950/30 border border-white/8 rounded-lg p-2 text-center">
-                        <span className="block text-lg font-black text-white tabular-nums">0.1</span>
-                    <span className="block text-[7.5px] text-slate-500 uppercase tracking-wider font-mono">ms 延迟</span>
-                  </div>
-                  <div className="bg-slate-950/30 border border-white/8 rounded-lg p-2 text-center">
-                    <span className="block text-lg font-black text-emerald-400 tabular-nums">100%</span>
-                    <span className="block text-[7.5px] text-slate-500 uppercase tracking-wider font-mono">本地计算</span>
-                  </div>
-                  <div className="bg-slate-950/30 border border-white/8 rounded-lg p-2 text-center">
-                    <span className="block text-lg font-black text-sky-400 tabular-nums">0</span>
-                    <span className="block text-[7.5px] text-slate-500 uppercase tracking-wider font-mono">外部依赖</span>
-                  </div>
-                </div>
-
-                {/* Bottom badge */}
-                <div className="flex items-center justify-between bg-indigo-500/8 border border-white/10 px-3 py-2 rounded-lg">
-                  <div className="flex items-center gap-1.5">
-                    <Shield className="w-3 h-3 text-indigo-400" />
-                    <span className="text-[9px] font-bold text-indigo-300 tracking-wide">隐私沙盒已激活</span>
-                  </div>
-                  <span className="text-[8px] text-indigo-500/60 font-mono">SEC_LEVEL: MAX</span>
-                </div>
-                  </div>
-                </div>
                   </BorderGlow>
                 </div>
               </div>
             </div>
+
           </motion.div>
         )}
 
