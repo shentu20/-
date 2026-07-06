@@ -1,0 +1,321 @@
+{
+  "project": {
+    "name": "创意设计作品集",
+    "path": "/Users/huangdong/Downloads/头脑训练游戏 2/creative-portfolio",
+    "operation": "create",
+    "deviceType": "desktop",
+    "language": "zh-CN",
+    "dashboardMode": false,
+    "replicationMode": null,
+    "sourceUrl": null,
+    "visualSpecExcerpt": null,
+    "styleDefinitionBrief": "Premium design portfolio / creative agency — warm stone neutrals, serif display + sans body, editorial asymmetric layout, GSAP ScrollTrigger motion with mask-reveal / stagger / parallax. Slow, silky easing. No bounce.",
+    "designRead": "creative portfolio / design directors / luxury editorial / showcase / avoid neon gradients",
+    "designDials": {
+      "layoutVariance": 5,
+      "motionIntensity": 4,
+      "visualDensity": 2
+    },
+    "styleContinuityAnchors": {
+      "colorSystem": {
+        "primaryColorRole": "warm stone neutral (#292524 primary-800) for text and accents, cream bg",
+        "brandHuePolicy": "single warm neutral hue; no secondary or accent brand colors",
+        "stateColors": "standard semantic success/warning/error/info"
+      },
+      "shapeSystem": "sharp edges, radius 2px only, full-bleed images",
+      "typographySystem": "Playfair Display for titles, Inter for body, JetBrains Mono for labels",
+      "spacingSystem": "generous whitespace, editorial rhythm",
+      "componentLanguage": "minimal — no cards, no borders, typography-driven",
+      "surfaceAndDepth": "border-only, no shadows except floating layers",
+      "imageryAndIconography": "full-bleed photography, no icons",
+      "interactionTone": "GSAP ScrollTrigger, slow easing, mask-reveal entrance, stagger, subtle parallax"
+    },
+    "specsConstraints": null,
+    "sharedProjectShellContract": {
+      "navigationShell": "fixed top-left logo + top-right nav links, minimal, no background bar, overlay on content",
+      "primaryColorSystem": "warm stone neutral scale, no secondary/accent",
+      "typographySystem": "Playfair Display for all headings, Inter for body, JetBrains Mono for labels/captions",
+      "radiusScale": "sharp — 2px max",
+      "surfaceDepthModel": "no shadows on static surfaces, border-only for cards",
+      "ctaStyle": "text-only links or outlined buttons, no filled backgrounds",
+      "alignmentRules": "left-aligned body, centered display headings, generous whitespace"
+    },
+    "generationTree": {
+      "root": {
+        "nodeId": "gen-project-shell",
+        "kind": "project-shell",
+        "pageIds": ["page-index", "page-works", "page-about"],
+        "output": "partials/project-shell.html",
+        "sharedRegions": ["nav-header", "footer"],
+        "privateRegions": [],
+        "mutableSlots": ["activeNavItem", "pageTitle"],
+        "status": "planned",
+        "children": [
+          {
+            "nodeId": "gen-page-index",
+            "kind": "page-leaf",
+            "pageIds": ["page-index"],
+            "output": "pages/index.html",
+            "sharedRegions": [],
+            "privateRegions": ["hero section", "selected works preview", "marquee", "about teaser"],
+            "mutableSlots": ["activeNavItem", "pageTitle"],
+            "status": "planned",
+            "children": []
+          },
+          {
+            "nodeId": "gen-page-works",
+            "kind": "page-leaf",
+            "pageIds": ["page-works"],
+            "output": "pages/works.html",
+            "sharedRegions": [],
+            "privateRegions": ["works grid with stagger animation"],
+            "mutableSlots": ["activeNavItem", "pageTitle"],
+            "status": "planned",
+            "children": []
+          },
+          {
+            "nodeId": "gen-page-about",
+            "kind": "page-leaf",
+            "pageIds": ["page-about"],
+            "output": "pages/about.html",
+            "sharedRegions": [],
+            "privateRegions": ["about content with parallax images"],
+            "mutableSlots": ["activeNavItem", "pageTitle"],
+            "status": "planned",
+            "children": []
+          }
+        ]
+      }
+    }
+  },
+  "designSource": {
+    "operatingMode": "free-explore",
+    "libraryIdentity": null,
+    "libraryPath": null,
+    "cssFilePath": "/Users/huangdong/Downloads/头脑训练游戏 2/creative-portfolio/colors_and_type.css",
+    "brandPrefix": "portfolio",
+    "themeMode": "light",
+    "designDecisionSummary": "Warm stone neutral palette, serif + sans pairing, editorial asymmetric layout, GSAP ScrollTrigger animations",
+    "componentContractKind": null,
+    "forbiddenInventedComponents": [],
+    "allowedComponents": [],
+    "styleConstraints": {
+      "radiusMax": 2,
+      "spacingBase": 1,
+      "fontSizeBody": 16,
+      "fontSizeMin": 12,
+      "controlHeightDefault": 36,
+      "controlHeightLarge": 44
+    },
+    "productContext": {
+      "kitType": null,
+      "productType": "Creative portfolio / design agency website"
+    },
+    "actualTokenNameReference": []
+  },
+  "pages": [
+    {
+      "nodeId": "page-index",
+      "slug": "index",
+      "title": "首页",
+      "htmlSrc": "pages/index.html",
+      "pageIndex": 1,
+      "stateGroupId": null,
+      "stateRole": null,
+      "baseStatePageId": null,
+      "sharedShellContract": [],
+      "mutableRegions": [],
+      "derivedFromHtmlSrc": null,
+      "derivationType": "original",
+      "sourcePageId": null,
+      "sourceHtmlSrc": null,
+      "pageType": "showcase",
+      "businessScenario": "Portfolio homepage — hero with mask-reveal animation, selected works, about teaser",
+      "visualNorthStar": "Full-screen hero with text mask-reveal animation using GSAP SplitText, large serif title staggering in line by line, followed by selected works grid with scroll-triggered stagger",
+      "compositionPattern": "Full-bleed hero with oversized typography → asymmetric 2-column works section → marquee strip → minimal about teaser",
+      "continuityAnchors": ["nav-header treatment", "serif headings", "warm stone palette", "generous whitespace"],
+      "libraryRestraintMode": false,
+      "uiKitPath": null,
+      "componentPlan": [],
+      "imagePlan": ["hero-visual.jpg", "work-branding.jpg", "work-editorial.jpg", "work-product.jpg"],
+      "chartsRequired": false,
+      "miniProgramStyle": false,
+      "qualityRisks": ["GSAP animation complexity", "CJK serif rendering"]
+    },
+    {
+      "nodeId": "page-works",
+      "slug": "works",
+      "title": "作品集",
+      "htmlSrc": "pages/works.html",
+      "pageIndex": 2,
+      "stateGroupId": null,
+      "stateRole": null,
+      "baseStatePageId": null,
+      "sharedShellContract": [],
+      "mutableRegions": [],
+      "derivedFromHtmlSrc": null,
+      "derivationType": "original",
+      "sourcePageId": null,
+      "sourceHtmlSrc": null,
+      "pageType": "showcase",
+      "businessScenario": "Full works grid — scroll-triggered stagger animation, image parallax on hover",
+      "visualNorthStar": "Masonry-style works grid with each item staggering in on scroll, images with subtle parallax shift, large Chinese section title sliding in from below",
+      "compositionPattern": "Large section title → staggered works grid → CTA footer",
+      "continuityAnchors": ["nav-header treatment", "serif headings", "warm stone palette", "generous whitespace"],
+      "libraryRestraintMode": false,
+      "uiKitPath": null,
+      "componentPlan": [],
+      "imagePlan": ["work-identity.jpg", "work-campaign.jpg", "work-digital.jpg", "work-spatial.jpg", "work-motion.jpg", "work-print.jpg"],
+      "chartsRequired": false,
+      "miniProgramStyle": false,
+      "qualityRisks": ["GSAP stagger animation", "image parallax"]
+    },
+    {
+      "nodeId": "page-about",
+      "slug": "about",
+      "title": "关于",
+      "htmlSrc": "pages/about.html",
+      "pageIndex": 3,
+      "stateGroupId": null,
+      "stateRole": null,
+      "baseStatePageId": null,
+      "sharedShellContract": [],
+      "mutableRegions": [],
+      "derivedFromHtmlSrc": null,
+      "derivationType": "original",
+      "sourcePageId": null,
+      "sourceHtmlSrc": null,
+      "pageType": "showcase",
+      "businessScenario": "About page — designer bio with parallax images, capabilities, contact CTA",
+      "visualNorthStar": "Split layout with large parallax image and staggered bio text, Chinese titles sliding up on scroll, elegant editorial rhythm",
+      "compositionPattern": "Hero portrait with text overlap → bio section with staggered paragraphs → capabilities strip → contact CTA",
+      "continuityAnchors": ["nav-header treatment", "serif headings", "warm stone palette", "generous whitespace"],
+      "libraryRestraintMode": false,
+      "uiKitPath": null,
+      "componentPlan": [],
+      "imagePlan": ["about-portrait.jpg", "about-studio.jpg"],
+      "chartsRequired": false,
+      "miniProgramStyle": false,
+      "qualityRisks": ["GSAP parallax", "CJK text stagger"]
+    }
+  ],
+  "assets": [
+    {
+      "filename": "hero-visual.jpg",
+      "role": "critical-hero",
+      "owningPage": "index",
+      "semanticDescription": "Abstract geometric composition with warm stone tones, editorial quality",
+      "status": "planned"
+    },
+    {
+      "filename": "work-branding.jpg",
+      "role": "supporting-content",
+      "owningPage": "index",
+      "semanticDescription": "Branding design project mockup, clean editorial style",
+      "status": "planned"
+    },
+    {
+      "filename": "work-editorial.jpg",
+      "role": "supporting-content",
+      "owningPage": "index",
+      "semanticDescription": "Editorial/magazine layout design, typography focused",
+      "status": "planned"
+    },
+    {
+      "filename": "work-product.jpg",
+      "role": "supporting-content",
+      "owningPage": "index",
+      "semanticDescription": "Product design showcase, minimal background",
+      "status": "planned"
+    },
+    {
+      "filename": "work-identity.jpg",
+      "role": "supporting-content",
+      "owningPage": "works",
+      "semanticDescription": "Visual identity design project, clean presentation",
+      "status": "planned"
+    },
+    {
+      "filename": "work-campaign.jpg",
+      "role": "supporting-content",
+      "owningPage": "works",
+      "semanticDescription": "Campaign visual design, editorial quality",
+      "status": "planned"
+    },
+    {
+      "filename": "work-digital.jpg",
+      "role": "supporting-content",
+      "owningPage": "works",
+      "semanticDescription": "Digital interface design, dark clean aesthetic",
+      "status": "planned"
+    },
+    {
+      "filename": "work-spatial.jpg",
+      "role": "supporting-content",
+      "owningPage": "works",
+      "semanticDescription": "Spatial/environmental design, architectural",
+      "status": "planned"
+    },
+    {
+      "filename": "work-motion.jpg",
+      "role": "supporting-content",
+      "owningPage": "works",
+      "semanticDescription": "Motion design still frame, dynamic composition",
+      "status": "planned"
+    },
+    {
+      "filename": "work-print.jpg",
+      "role": "supporting-content",
+      "owningPage": "works",
+      "semanticDescription": "Print design piece, editorial quality",
+      "status": "planned"
+    },
+    {
+      "filename": "about-portrait.jpg",
+      "role": "supporting-content",
+      "owningPage": "about",
+      "semanticDescription": "Designer portrait, professional studio setting",
+      "status": "planned"
+    },
+    {
+      "filename": "about-studio.jpg",
+      "role": "supporting-content",
+      "owningPage": "about",
+      "semanticDescription": "Design studio workspace, warm ambient lighting",
+      "status": "planned"
+    }
+  ],
+  "wiringPlan": [
+    {
+      "sourceNodeId": "page-index",
+      "domId": "cta-works",
+      "targetPageId": "page-works"
+    },
+    {
+      "sourceNodeId": "page-index",
+      "domId": "cta-about",
+      "targetPageId": "page-about"
+    },
+    {
+      "sourceNodeId": "page-works",
+      "domId": "cta-about",
+      "targetPageId": "page-about"
+    }
+  ],
+  "hiddenInteractionPlan": [
+    {
+      "sourceNodeId": "page-works",
+      "domId": "back-home",
+      "targetPageId": "page-index",
+      "hideEdge": true,
+      "reason": "logo link"
+    },
+    {
+      "sourceNodeId": "page-about",
+      "domId": "back-home",
+      "targetPageId": "page-index",
+      "hideEdge": true,
+      "reason": "logo link"
+    }
+  ]
+}

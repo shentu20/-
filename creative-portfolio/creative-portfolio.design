@@ -1,0 +1,153 @@
+{
+  "data": [
+    {
+      "id": "page-index",
+      "type": "page",
+      "title": "首页",
+      "version": 1,
+      "createdAt": 1751704800000,
+      "canvasData": {
+        "x": 0,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/index.html",
+        "interactions": [
+          {
+            "domId": "cta-works",
+            "targetPageId": "page-works"
+          },
+          {
+            "domId": "cta-about",
+            "targetPageId": "page-about"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-works",
+      "type": "page",
+      "title": "作品集",
+      "version": 1,
+      "createdAt": 1751704800000,
+      "canvasData": {
+        "x": 620,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/works.html",
+        "interactions": [
+          {
+            "domId": "cta-about",
+            "targetPageId": "page-about"
+          },
+          {
+            "domId": "back-home",
+            "targetPageId": "page-index",
+            "hideEdge": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-about",
+      "type": "page",
+      "title": "关于",
+      "version": 1,
+      "createdAt": 1751704800000,
+      "canvasData": {
+        "x": 1240,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/about.html",
+        "interactions": [
+          {
+            "domId": "back-home",
+            "targetPageId": "page-index",
+            "hideEdge": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "image-001",
+      "type": "image",
+      "title": "首屏主视觉",
+      "version": 1,
+      "createdAt": 1751704800000,
+      "canvasData": {
+        "x": 0,
+        "y": 1218
+      },
+      "devMetadata": {
+        "imageSrc": "assets/hero-visual.jpg"
+      }
+    },
+    {
+      "id": "image-002",
+      "type": "image",
+      "title": "品牌设计项目",
+      "version": 1,
+      "createdAt": 1751704800000,
+      "canvasData": {
+        "x": 620,
+        "y": 1218
+      },
+      "devMetadata": {
+        "imageSrc": "assets/work-branding.jpg"
+      }
+    },
+    {
+      "id": "image-003",
+      "type": "image",
+      "title": "编辑排版项目",
+      "version": 1,
+      "createdAt": 1751704800000,
+      "canvasData": {
+        "x": 1240,
+        "y": 1218
+      },
+      "devMetadata": {
+        "imageSrc": "assets/work-editorial.jpg"
+      }
+    },
+    {
+      "id": "image-004",
+      "type": "image",
+      "title": "产品设计项目",
+      "version": 1,
+      "createdAt": 1751704800000,
+      "canvasData": {
+        "x": 1860,
+        "y": 1218
+      },
+      "devMetadata": {
+        "imageSrc": "assets/work-product.jpg"
+      }
+    },
+    {
+      "id": "image-005",
+      "type": "image",
+      "title": "首屏主视觉矢量版",
+      "version": 1,
+      "createdAt": 1751704800000,
+      "canvasData": {
+        "x": 2480,
+        "y": 1218
+      },
+      "devMetadata": {
+        "imageSrc": "assets/hero-visual.svg"
+      }
+    }
+  ],
+  "config": {
+    "autoLayout": true,
+    "deviceType": "desktop",
+    "projectName": "创意设计作品集",
+    "designLibrary": null
+  }
+}

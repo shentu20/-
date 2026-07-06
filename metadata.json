@@ -1,0 +1,6 @@
+{
+  "name": "头脑训练",
+  "description": "基于神经科学设计的脑力训练工具，内置舒尔特方格、文字颜色挑战、空间记忆等科学小游戏，帮助提升注意力、记忆力与执行控制能力。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品集 — STUDIO.</title>
+    <style id="theme-vars">
+:root {
+  /* ===== Brand Primary ===== */
+  --color-primary-50: #fafaf9;
+  --color-primary-100: #f5f5f4;
+  --color-primary-200: #e7e5e4;
+  --color-primary-300: #d6d3d1;
+  --color-primary-400: #a8a29e;
+  --color-primary-500: #78716c;
+  --color-primary-600: #57534e;
+  --color-primary-700: #44403c;
+  --color-primary-800: #292524;
+  --color-primary-900: #1c1917;
+  --color-primary-950: #0c0a09;
+
+  /* ===== Neutral Surface ===== */
+  --color-bg: #fafaf9;
+  --color-bg-inverted: #0c0a09;
+  --color-surface: #ffffff;
+  --color-surface-inverted: #1c1917;
+  --color-surface-elevated: #ffffff;
+
+  /* ===== Semantic State Colors ===== */
+  --state-success: #16a34a;
+  --state-warning: #ca8a04;
+  --state-error: #dc2626;
+  --state-info: #2563eb;
+
+  /* ===== Typography ===== */
+  --font-display: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+  --font-body: 'Inter', 'Noto Sans SC', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+  --text-7xl: 4.5rem;
+  --text-8xl: 6rem;
+  --text-9xl: 8rem;
+
+  --leading-tight: 1.1;
+  --leading-snug: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+
+  --tracking-tighter: -0.04em;
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.05em;
+  --tracking-wider: 0.1em;
+  --tracking-widest: 0.2em;
+
+  /* ===== Radius ===== */
+  --radius-sm: 2px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* ===== Spacing Scale ===== */
+  --space-0: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+  --space-40: 10rem;
+  --space-48: 12rem;
+  --space-64: 16rem;
+
+  /* ===== Shadow ===== */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.03);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.05);
+}
+
+.dark {
+  --color-bg: #0c0a09;
+  --color-bg-inverted: #fafaf9;
+  --color-surface: #1c1917;
+  --color-surface-inverted: #ffffff;
+  --color-surface-elevated: #292524;
+}
+
+    </style>
+    <style type="text/tailwindcss">
+  @theme inline {
+    --color-primary: var(--color-primary-800);
+    --color-foreground: var(--color-primary-950);
+    --color-surface: var(--color-surface);
+  }
+  </style>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.1/dist/index.global.js"></script>
+    <script src="https://unpkg.com/lucide@1.8.0/dist/umd/lucide.min.js"></script>
+    <style type="text/tailwindcss">
+  
+  @layer base {
+    body { background: var(--color-surface); color: var(--color-foreground); }
+    td, th { @apply break-words; word-break: break-all; word-break: auto-phrase; }
+    th { @apply whitespace-nowrap; }
+  }
+    </style>
+    <style>
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+      [data-icon] {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        -webkit-mask-size: contain;
+        mask-size: contain;
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        -webkit-mask-position: center;
+        mask-position: center;
+        background-color: currentColor;
+      }
+    </style>
+</head>
+<body class="min-h-screen font-sans antialiased">
+    <main>
+      <!-- ========== INHERITED: HEADER (from project-shell.html) ========== -->
+      <header class="fixed top-0 left-0 w-full z-50 mix-blend-difference">
+        <nav class="flex items-center justify-between px-8 py-6">
+          <a href="#" data-dom-id="back-home" class="text-white font-serif text-xl tracking-tight" style="font-family: 'Playfair Display', serif;">STUDIO.</a>
+          <div class="flex items-center gap-8">
+            <!-- SLOT: activeNavItem → works -->
+            <a data-nav-key="home" href="#" class="text-white text-sm tracking-widest uppercase opacity-60 hover:opacity-100 transition-opacity duration-500">首页</a>
+            <a data-nav-key="works" data-active="true" href="#" class="text-white text-sm tracking-widest uppercase transition-opacity duration-500" style="opacity:1;">作品集</a>
+            <a data-nav-key="about" href="#" class="text-white text-sm tracking-widest uppercase opacity-60 hover:opacity-100 transition-opacity duration-500">关于我们</a>
+          </div>
+        </nav>
+      </header>
+
+      <!-- ========== PAGE HEADER SECTION (~60vh) ========== -->
+      <section class="relative flex items-end px-8 pb-16 md:pb-24 lg:pb-32" style="min-height: 60vh; background: var(--color-primary-950);">
+        <div class="max-w-7xl mx-auto w-full">
+          <h1 class="page-hero-title font-serif" style="font-family: 'Playfair Display', serif; font-size: clamp(40px, 6vw, 88px); line-height: 1.08; letter-spacing: -0.03em; color: #fafaf9; text-wrap: balance; word-break: keep-all; overflow-wrap: break-word;">
+            作品集
+          </h1>
+          <div class="page-hero-meta mt-8 flex flex-col md:flex-row md:items-end md:justify-between gap-4 md:gap-8">
+            <p class="page-hero-subtitle" style="font-family: 'Inter', sans-serif; font-size: clamp(15px, 1.1vw, 18px); color: rgba(250, 250, 249, 0.55); line-height: 1.6;">
+              精选品牌与视觉设计项目
+            </p>
+            <p class="page-hero-label" style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.2em; color: rgba(250, 250, 249, 0.3); text-transform: uppercase;">
+              SELECTED WORKS — 2024-2026
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== WORKS GRID (asymmetric masonry-like) ========== -->
+      <section class="px-8 py-24 md:py-32 lg:py-40" style="background: var(--color-bg);">
+        <div class="max-w-7xl mx-auto">
+
+          <div class="stagger-group grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-6 lg:gap-8">
+
+            <!-- Work 1 — large, full-width image -->
+            <div class="stagger-child md:col-span-8 group cursor-pointer work-item">
+              <div class="overflow-hidden">
+                <img src="../assets/work-branding.jpg" alt="品牌设计项目" class="parallax-img w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" style="aspect-ratio: 16/9;">
+              </div>
+              <div class="mt-6 flex items-baseline justify-between">
+                <h3 class="font-serif text-lg md:text-xl" style="font-family: 'Playfair Display', serif; color: var(--color-primary-900);">品牌视觉系统</h3>
+                <span class="text-xs tracking-wider uppercase" style="font-family: 'JetBrains Mono', monospace; color: var(--color-primary-400);">品牌设计</span>
+              </div>
+            </div>
+
+            <!-- Work 2 — tall, right column -->
+            <div class="stagger-child md:col-span-4 md:mt-24 group cursor-pointer work-item">
+              <div class="overflow-hidden">
+                <img src="../assets/work-editorial.jpg" alt="编辑设计项目" class="parallax-img w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" style="aspect-ratio: 3/4;">
+              </div>
+              <div class="mt-6 flex items-baseline justify-between">
+                <h3 class="font-serif text-lg md:text-xl" style="font-family: 'Playfair Display', serif; color: var(--color-primary-900);">刊物视觉</h3>
+                <span class="text-xs tracking-wider uppercase" style="font-family: 'JetBrains Mono', monospace; color: var(--color-primary-400);">编辑设计</span>
+              </div>
+            </div>
+
+            <!-- Work 3 — CSS color block (no image), medium -->
+            <div class="stagger-child md:col-span-5 md:col-start-1 group cursor-pointer work-item">
+              <div class="overflow-hidden flex items-center justify-center" style="aspect-ratio: 4/3; background: var(--color-primary-800);">
+                <span class="font-serif text-2xl md:text-3xl tracking-tight" style="font-family: 'Playfair Display', serif; color: var(--color-primary-300);">01</span>
+              </div>
+              <div class="mt-6 flex items-baseline justify-between">
+                <h3 class="font-serif text-lg md:text-xl" style="font-family: 'Playfair Display', serif; color: var(--color-primary-900);">产品体验</h3>
+                <span class="text-xs tracking-wider uppercase" style="font-family: 'JetBrains Mono', monospace; color: var(--color-primary-400);">产品设计</span>
+              </div>
+            </div>
+
+            <!-- Work 4 — image, wide offset -->
+            <div class="stagger-child md:col-span-6 md:col-start-7 md:-mt-8 group cursor-pointer work-item">
+              <div class="overflow-hidden">
+                <img src="../assets/work-product.jpg" alt="数字体验项目" class="parallax-img w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" style="aspect-ratio: 16/10;">
+              </div>
+              <div class="mt-6 flex items-baseline justify-between">
+                <h3 class="font-serif text-lg md:text-xl" style="font-family: 'Playfair Display', serif; color: var(--color-primary-900);">数字交互</h3>
+                <span class="text-xs tracking-wider uppercase" style="font-family: 'JetBrains Mono', monospace; color: var(--color-primary-400);">数字体验</span>
+              </div>
+            </div>
+
+            <!-- Work 5 — CSS color block, tall -->
+            <div class="stagger-child md:col-span-4 md:col-start-4 group cursor-pointer work-item">
+              <div class="overflow-hidden flex items-center justify-center" style="aspect-ratio: 3/5; background: var(--color-primary-200);">
+                <span class="font-serif text-2xl md:text-3xl tracking-tight" style="font-family: 'Playfair Display', serif; color: var(--color-primary-700);">02</span>
+              </div>
+              <div class="mt-6 flex items-baseline justify-between">
+                <h3 class="font-serif text-lg md:text-xl" style="font-family: 'Playfair Display', serif; color: var(--color-primary-900);">空间叙事</h3>
+                <span class="text-xs tracking-wider uppercase" style="font-family: 'JetBrains Mono', monospace; color: var(--color-primary-400);">空间设计</span>
+              </div>
+            </div>
+
+            <!-- Work 6 — image reused, full-width bottom -->
+            <div class="stagger-child md:col-span-8 md:col-start-3 group cursor-pointer work-item">
+              <div class="overflow-hidden">
+                <img src="../assets/work-branding.jpg" alt="动态设计项目" class="parallax-img w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" style="aspect-ratio: 21/9;">
+              </div>
+              <div class="mt-6 flex items-baseline justify-between">
+                <h3 class="font-serif text-lg md:text-xl" style="font-family: 'Playfair Display', serif; color: var(--color-primary-900);">动态图形</h3>
+                <span class="text-xs tracking-wider uppercase" style="font-family: 'JetBrains Mono', monospace; color: var(--color-primary-400);">动态设计</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ========== CTA SECTION ========== -->
+      <section class="px-8 py-24 md:py-32 lg:py-40" style="background: var(--color-primary-950);">
+        <div class="max-w-7xl mx-auto cta-section flex flex-col items-center text-center">
+          <h2 class="section-title font-serif" style="font-family: 'Playfair Display', serif; font-size: clamp(28px, 3.5vw, 48px); line-height: 1.18; letter-spacing: -0.02em; color: #fafaf9; text-wrap: balance; word-break: keep-all;">
+            有合作想法？
+          </h2>
+          <div class="mt-12 cta-link">
+            <a href="#" data-dom-id="cta-about" class="inline-flex items-center gap-4 group/link" style="color: #fafaf9;">
+              <span class="text-sm tracking-widest uppercase" style="font-family: 'JetBrains Mono', monospace;">联系我们</span>
+              <span class="inline-block w-8 h-px transition-all duration-500 ease-out group-hover/link:w-16 group-hover/link:opacity-100" style="background: #fafaf9; opacity: 0.4;"></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== INHERITED: FOOTER (from project-shell.html) ========== -->
+      <footer class="px-8 py-12 mt-0" style="border-top: 1px solid var(--color-primary-200); background: var(--color-primary-950);">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 md:gap-0">
+          <p class="text-xs tracking-wider uppercase" style="font-family: 'JetBrains Mono', monospace; color: var(--color-primary-400);">hello@studio.design</p>
+          <p class="text-xs tracking-wider" style="font-family: 'JetBrains Mono', monospace; color: var(--color-primary-400);">&copy; 2026 STUDIO. All rights reserved.</p>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Custom page styles (free-explore, placed in body per SSOT rules) -->
+    <style>
+      @media (prefers-reduced-motion: reduce) {
+        .page-hero-title, .page-hero-subtitle, .page-hero-label,
+        .section-title, .stagger-child, .parallax-img,
+        .work-item, .cta-section {
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+        }
+      }
+    </style>
+
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      gsap.registerPlugin(ScrollTrigger);
+
+      // === Page opening: title slides in from below ===
+      var heroTl = gsap.timeline({ defaults: { ease: "power4.out" }});
+      heroTl
+        .from(".page-hero-title", {
+          y: 120,
+          opacity: 0,
+          duration: 1.6
+        })
+        .from(".page-hero-subtitle", {
+          y: 60,
+          opacity: 0,
+          duration: 1.2
+        }, "-=0.8")
+        .from(".page-hero-label", {
+          y: 40,
+          opacity: 0,
+          duration: 1
+        }, "-=0.6");
+
+      // === Works grid stagger entrance ===
+      gsap.utils.toArray(".stagger-group").forEach(function(group) {
+        var children = group.querySelectorAll(".stagger-child");
+        gsap.from(children, {
+          y: 80,
+          opacity: 0,
+          duration: 1.4,
+          stagger: 0.2,
+          ease: "power4.out",
+          scrollTrigger: {
+            trigger: group,
+            start: "top 75%",
+            once: true
+          }
+        });
+      });
+
+      // === Scroll-triggered reveal per work item ===
+      gsap.utils.toArray(".work-item").forEach(function(item) {
+        gsap.from(item, {
+          y: 60,
+          opacity: 0,
+          duration: 1.2,
+          ease: "power3.out",
+          scrollTrigger: {
+            trigger: item,
+            start: "top 85%",
+            once: true
+          }
+        });
+      });
+
+      // === Image parallax on scroll ===
+      gsap.utils.toArray(".parallax-img").forEach(function(img) {
+        gsap.to(img, {
+          yPercent: -10,
+          ease: "none",
+          scrollTrigger: {
+            trigger: img,
+            start: "top bottom",
+            end: "bottom top",
+            scrub: 1
+          }
+        });
+      });
+
+      // === CTA section reveal ===
+      gsap.utils.toArray(".cta-section").forEach(function(cta) {
+        gsap.from(cta, {
+          y: 60,
+          opacity: 0,
+          duration: 1.4,
+          ease: "power4.out",
+          scrollTrigger: {
+            trigger: cta,
+            start: "top 85%",
+            once: true
+          }
+        });
+      });
+
+      // === Section title scroll reveal ===
+      gsap.utils.toArray(".section-title").forEach(function(title) {
+        gsap.from(title, {
+          y: 80,
+          opacity: 0,
+          duration: 1.4,
+          ease: "power4.out",
+          scrollTrigger: {
+            trigger: title,
+            start: "top 85%",
+            once: true
+          }
+        });
+      });
+    });
+    </script>
+
+    <!-- Lucide init -->
+    <script>lucide.createIcons();</script>
+</body>
+</html>

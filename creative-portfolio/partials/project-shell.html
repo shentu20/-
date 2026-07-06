@@ -1,0 +1,29 @@
+<!-- PROJECT SHELL FRAGMENT — DO NOT include html/head/body -->
+<!-- Fonts: Playfair Display (serif headings), Inter (body), JetBrains Mono (details) -->
+<!-- Tailwind CDN + Google Fonts loaded in consuming page <head> -->
+<!-- <script src="https://cdn.tailwindcss.com"></script> -->
+<!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet"> -->
+
+<!-- ========== HEADER ========== -->
+<header class="fixed top-0 left-0 w-full z-50 mix-blend-difference">
+  <nav class="flex items-center justify-between px-8 py-6">
+    <!-- Logo -->
+    <a href="#" class="text-white font-serif text-xl tracking-tight" style="font-family: 'Playfair Display', serif;">STUDIO.</a>
+
+    <!-- Navigation Links -->
+    <div class="flex items-center gap-8">
+      <!-- SLOT: activeNavItem -->
+      <a data-nav-key="home" href="#" class="text-white text-sm tracking-widest uppercase opacity-60 hover:opacity-100 transition-opacity duration-500">首页</a>
+      <a data-nav-key="works" href="#" class="text-white text-sm tracking-widest uppercase opacity-60 hover:opacity-100 transition-opacity duration-500">作品集</a>
+      <a data-nav-key="about" href="#" class="text-white text-sm tracking-widest uppercase opacity-60 hover:opacity-100 transition-opacity duration-500">关于</a>
+    </div>
+  </nav>
+</header>
+
+<!-- ========== FOOTER ========== -->
+<footer class="border-t border-stone-200 px-8 py-12 mt-32">
+  <div class="max-w-7xl mx-auto flex justify-between items-center">
+    <p class="text-stone-400 text-xs tracking-wider uppercase" style="font-family: 'JetBrains Mono', monospace;">hello@studio.design</p>
+    <p class="text-stone-400 text-xs tracking-wider" style="font-family: 'JetBrains Mono', monospace;">&copy; 2026 STUDIO. All rights reserved.</p>
+  </div>
+</footer>

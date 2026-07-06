@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF6F1"/>
+      <stop offset="50%" stop-color="#F0EBE3"/>
+      <stop offset="100%" stop-color="#E8E0D4"/>
+    </linearGradient>
+    <radialGradient id="circ1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D4C5B2" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#D4C5B2" stop-opacity="0.05"/>
+    </radialGradient>
+    <radialGradient id="circ2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C4B09A" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C4B09A" stop-opacity="0.03"/>
+    </radialGradient>
+    <radialGradient id="circ3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B8A48E" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#B8A48E" stop-opacity="0.02"/>
+    </radialGradient>
+    <radialGradient id="circ4" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D9CEBF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#D9CEBF" stop-opacity="0.05"/>
+    </radialGradient>
+    <radialGradient id="circ5" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EDE6DB" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#EDE6DB" stop-opacity="0.02"/>
+    </radialGradient>
+    <linearGradient id="lineGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C8B8A4" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#C8B8A4" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="lineGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B5A28E" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#B5A28E" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#B5A28E" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="lineGrad3" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D1C3B0" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#D1C3B0" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+
+  <!-- Subtle texture overlay -->
+  <filter id="noise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feBlend in="SourceGraphic" mode="multiply" result="blend"/>
+    <feComponentTransfer>
+      <feFuncA type="linear" slope="0.03"/>
+    </feComponentTransfer>
+  </filter>
+  <rect width="1280" height="720" filter="url(#noise)" opacity="0.4"/>
+
+  <!-- Large soft circle - right -->
+  <circle cx="920" cy="320" r="280" fill="url(#circ1)"/>
+
+  <!-- Medium circle - upper left area -->
+  <circle cx="340" cy="180" r="200" fill="url(#circ2)"/>
+
+  <!-- Small accent circle - bottom center -->
+  <circle cx="640" cy="560" r="150" fill="url(#circ3)"/>
+
+  <!-- Large very subtle circle - left -->
+  <circle cx="180" cy="480" r="240" fill="url(#circ4)"/>
+
+  <!-- Soft highlight circle - center right -->
+  <circle cx="780" cy="220" r="180" fill="url(#circ5)"/>
+
+  <!-- Overlapping translucent ring - no fill, just stroke -->
+  <circle cx="860" cy="400" r="220" fill="none" stroke="#C4B09A" stroke-width="0.5" opacity="0.25"/>
+  <circle cx="500" cy="300" r="260" fill="none" stroke="#D1C3B0" stroke-width="0.5" opacity="0.2"/>
+  <circle cx="700" cy="200" r="140" fill="none" stroke="#B8A48E" stroke-width="0.3" opacity="0.2"/>
+
+  <!-- Thin elegant lines creating depth -->
+  <!-- Diagonal line upper-left to center -->
+  <line x1="80" y1="60" x2="520" y2="360" stroke="url(#lineGrad1)" stroke-width="0.6" opacity="0.5"/>
+
+  <!-- Horizontal line across -->
+  <line x1="200" y1="280" x2="1080" y2="310" stroke="url(#lineGrad2)" stroke-width="0.5" opacity="0.4"/>
+
+  <!-- Another diagonal -->
+  <line x1="600" y1="100" x2="1100" y2="500" stroke="url(#lineGrad3)" stroke-width="0.5" opacity="0.35"/>
+
+  <!-- Subtle vertical accent -->
+  <line x1="400" y1="120" x2="420" y2="600" stroke="#C8B8A4" stroke-width="0.4" opacity="0.15"/>
+
+  <!-- Fine cross-hatching detail area -->
+  <g opacity="0.12" transform="translate(750, 150)">
+    <line x1="0" y1="0" x2="80" y2="80" stroke="#B5A28E" stroke-width="0.4"/>
+    <line x1="20" y1="0" x2="100" y2="80" stroke="#B5A28E" stroke-width="0.4"/>
+    <line x1="40" y1="0" x2="120" y2="80" stroke="#B5A28E" stroke-width="0.4"/>
+    <line x1="0" y1="20" x2="80" y2="100" stroke="#B5A28E" stroke-width="0.4"/>
+    <line x1="0" y1="40" x2="80" y2="120" stroke="#B5A28E" stroke-width="0.4"/>
+  </g>
+
+  <!-- Small dot accents -->
+  <circle cx="960" cy="180" r="2.5" fill="#C4B09A" opacity="0.3"/>
+  <circle cx="280" cy="340" r="2" fill="#D1C3B0" opacity="0.25"/>
+  <circle cx="1100" cy="480" r="3" fill="#B8A48E" opacity="0.2"/>
+  <circle cx="160" cy="120" r="1.5" fill="#C8B8A4" opacity="0.35"/>
+  <circle cx="700" cy="600" r="2" fill="#D4C5B2" opacity="0.25"/>
+
+  <!-- Clean white/cream space on left-center for text overlay -->
+  <rect x="80" y="260" width="480" height="200" rx="0" fill="#FAF6F1" opacity="0.3"/>
+</svg>
